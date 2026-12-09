@@ -1,16 +1,314 @@
+# cite-tutor
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CITE TUTOR</title>
+    <title>Site Tutor | Learn Smarter</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <div class="hed"><h1>CITE Tutor</h1></div>
-    <br><br>
-    <div><button type="submit" id="ex">Explore</button></div>
-    <span><div class="id1">Lstest workflow</div></span>
-    <link rel="script" href="script.js">
+
+    <!-- NAVBAR -->
+    
+    <header class="navbar">
+        <div class="logo">
+            <div class="logo-icon">S</div>
+            <span>Site<span class="purple">Tutor</span></span>
+        </div>
+
+        <nav id="navbar">
+            <a href="#"  class="tab">Home</a>
+            <a href="#"  class="tab">Features</a>
+            <a href="#"  class="tab">Study Materials</a>
+            <a href="#"  class="tab">About</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <span class="login">Log in</span>
+            <span class="signup">Get Started</span>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero">
+
+        <div class="hero-content">
+            <div class="tag">✦ YOUR PERSONAL AI LEARNING SPACE</div>
+
+            <h1>
+                Learn smarter.<br>
+                Grow <span class="purple">faster.</span>
+            </h1>
+
+            <p>
+                Your learning journey, simplified. Explore study
+                materials, understand difficult concepts and
+                discover a smarter way to learn.
+            </p>
+
+            <div class="hero-buttons">
+                <span class="primary-btn">Explore Platform →</span>
+                <span class="secondary-btn">Discover Features</span>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <h3>24/7</h3>
+                    <p>Learning Support</p>
+                </div>
+
+                <div>
+                    <h3>100%</h3>
+                    <p>Student Focused</p>
+                </div>
+
+                <div>
+                    <h3>∞</h3>
+                    <p>Learning Possibilities</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="floating-card top-card">
+                <span>✦</span>
+                <div>
+                    <strong>Smart Learning</strong>
+                    <small>Learn at your own pace</small>
+                </div>
+            </div>
+
+            <div class="learning-card">
+                <div class="card-heading">
+                    <span>Learning Overview</span>
+                    <span class="dots">•••</span>
+                </div>
+
+                <div class="welcome">
+                    <div>
+                        <small>WELCOME BACK!</small>
+                        <h2>Ready to learn?</h2>
+                    </div>
+                    <div class="avatar">S</div>
+                </div>
+
+                <div class="progress-section">
+                    <div class="progress-info">
+                        <span>Weekly Progress</span>
+                        <strong>75%</strong>
+                    </div>
+                    <div class="progress-bar">
+                        <div></div>
+                    </div>
+                </div>
+
+                <div class="subject-heading">Your Learning Areas</div>
+
+                <div class="subject">
+                    <div class="subject-icon blue-bg">⌘</div>
+                    <div>
+                        <strong>Computer Science</strong>
+                        <small>12 learning topics</small>
+                    </div>
+                    <span>↗</span>
+                </div>
+
+                <div class="subject">
+                    <div class="subject-icon pink-bg">∑</div>
+                    <div>
+                        <strong>Mathematics</strong>
+                        <small>8 learning topics</small>
+                    </div>
+                    <span>↗</span>
+                </div>
+
+                <div class="subject">
+                    <div class="subject-icon green-bg">⚛</div>
+                    <div>
+                        <strong>Engineering</strong>
+                        <small>10 learning topics</small>
+                    </div>
+                    <span>↗</span>
+                </div>
+            </div>
+
+            <div class="floating-card bottom-card">
+                <span class="sparkle">✦</span>
+                <div>
+                    <strong>AI Powered Learning</strong>
+                    <small>A smarter way to understand</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features section">
+        <div class="section-heading">
+            <span class="tag">WHAT WE OFFER</span>
+            <h2>Everything you need to <span class="purple">learn better.</span></h2>
+            <p>One platform. Multiple possibilities. A better learning experience.</p>
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon violet">✦</div>
+                <h3>AI Personal Tutor</h3>
+                <p>Explore concepts, understand complex topics and get personalized learning assistance.</p>
+                <span class="feature-link">AI Learning Space →</span>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon blue">▤</div>
+                <h3>Study Materials</h3>
+                <p>Keep your notes, PDFs and important academic resources organized in one place.</p>
+                <span class="feature-link"><a href="explore.html">Explore Resources →</a></span>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon orange">◎</div>
+                <h3>Smart Learning</h3>
+                <p>Build better study habits and make your learning journey more productive.</p>
+                <span class="feature-link">Discover More →</span>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon green">◈</div>
+                <h3>Progress Tracking</h3>
+                <p>Visualize your learning progress and keep track of your academic goals.</p>
+                <span class="feature-link">View Progress →</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- AI TUTOR -->
+    <section class="ai-section section">
+        <div class="ai-content">
+            <span class="tag">MEET YOUR AI STUDY PARTNER</span>
+            <h2>A smarter way to understand <span class="purple">anything.</span></h2>
+
+            <p>
+                Learning doesn't have to be complicated.
+                Site Tutor brings intelligent learning assistance
+                into one simple and student-friendly space.
+            </p>
+
+            <div class="ai-points">
+                <div>✓ Simplified explanations</div>
+                <div>✓ Concept-based learning</div>
+                <div>✓ Personalized study experience</div>
+            </div>
+
+            <span class="primary-btn"><a href="#hero">Explore AI Tutor →</a></span>
+        </div>
+
+        <div class="chat-preview">
+            <div class="chat-header">
+                <div class="ai-avatar">✦</div>
+                <div>
+                    <strong>Site Tutor AI</strong>
+                    <small>Personal Learning Assistant</small>
+                </div>
+                <span class="online-dot"></span>
+            </div>
+
+            <div class="chat-body">
+                <div class="message ai-message">
+                    Hello! I'm your AI learning assistant. What would you like to understand today?
+                </div>
+
+                <div class="message user-message">
+                    Explain Artificial Intelligence in simple words.
+                </div>
+
+                <div class="message ai-message">
+                    Artificial Intelligence (AI) is a technology that enables computers to perform tasks that usually require human intelligence, such as learning and problem-solving.
+                </div>
+
+                <div class="chat-suggestions">
+                    <span>Give an example</span>
+                    <span>Explain simply</span>
+                </div>
+            </div>
+
+            <div class="chat-input">
+                <span>Ask anything about your studies...</span>
+                <div>↑</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STUDY MATERIALS -->
+    <section class="materials section">
+        <div class="section-heading">
+            <span class="tag">YOUR DIGITAL LIBRARY</span>
+            <h2>All your study resources <span class="purple">in one place.</span></h2>
+            <p>Keep your academic materials organized and easy to explore.</p>
+        </div>
+
+        <div class="material-grid">
+            <div class="material-card">
+                <div class="file-icon pdf">PDF</div>
+                <div>
+                    <h3>Engineering Mathematics</h3>
+                    <p>PDF Document · 2.4 MB</p>
+                </div>
+                <span class="file-arrow">↗</span>
+            </div>
+
+            <div class="material-card">
+                <div class="file-icon doc">DOC</div>
+                <div>
+                    <h3>Programming Fundamentals</h3>
+                    <p>Study Notes · 1.8 MB</p>
+                </div>
+                <span class="file-arrow">↗</span>
+            </div>
+
+            <div class="material-card">
+                <div class="file-icon ppt">PPT</div>
+                <div>
+                    <h3>Database Management</h3>
+                    <p>Presentation · 3.2 MB</p>
+                </div>
+                <span class="file-arrow">↗</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <span class="tag">START YOUR JOURNEY</span>
+            <h2>Make every study session <span>count.</span></h2>
+            <p>Discover a smarter and simpler way to learn with Site Tutor.</p>
+            <span class="cta-button">Get Started Today →</span>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-top">
+            <div class="logo">
+                <div class="logo-icon">S</div>
+                <span>Site<span class="purple">Tutor</span></span>
+            </div>
+
+            <p>Making learning simpler, smarter and more accessible.</p>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 Site Tutor. All rights reserved.</span>
+            <span>Designed for learners. Built for growth.</span>
+        </div>
+    </footer>
+
 </body>
 </html>

@@ -8,9 +8,20 @@
   
 }
 
+#navbar{
+    font-style: none;
+    text-align: right;
+  
+}
 
+.tab{
+    padding-right: auto;
+}
 
-
+.login{
+    text-align: center;
+    text-decoration: solid black;
+}
 
 
 
