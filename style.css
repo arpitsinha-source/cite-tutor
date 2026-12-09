@@ -1,0 +1,35 @@
+:root{
+    --bg:(background-color: seashell;)
+}
+
+
+*{
+   background-color: seashell;
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.hed{
+    display: block;
+    margin: auto;
+}
